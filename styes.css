@@ -1,0 +1,1232 @@
+/*__________________________________________________________________________________________-*/
+/* Estilos para el header de DIRCRI */
+.text-justify {
+    text-align: justify;
+}
+
+/* Sección superior con escudos */
+.header-escudos {
+    background: linear-gradient(to right, 
+        rgba(14, 75, 57, 1) 0%,        /* sólido al inicio */
+        rgba(14, 75, 57, 0.97) 20%,  
+        rgba(14, 75, 57, 0.95) 30%,  
+        rgba(14, 75, 57, 0.90) 40%,  
+        rgba(14, 75, 57, 0.80) 50%,  
+        rgba(14, 75, 57, 0.60) 55%,  
+        rgba(14, 75, 57, 0.45) 60%,  
+        rgba(14, 75, 57, 0.30) 65%,  
+        rgba(14, 75, 57, 0.15) 70%,  
+        rgba(14, 75, 57, 0) 80%        /* termina la transparencia antes del final */
+    );
+    font-family: Arial, sans-serif;
+}
+/* Logo PNP y DIRCRI tamaño base */
+.logo-pnp {
+    max-height: 90px;
+    height: auto;
+}
+
+.logo-dircri {
+    max-height: 90px;
+    height: auto;
+    position: absolute;
+    top: 8px;
+    /* separación superior */
+    right: 8px;
+    /* separación lateral */
+}
+
+
+/* Ajustes para tablets */
+@media (max-width: 768px) {
+
+    .logo-pnp,
+    .logo-dircri {
+        max-height: 60px;
+    }
+
+    .header-titulo-principal {
+        font-size: 1.4rem;
+    }
+
+    .header-subtitulo {
+        font-size: 1rem;
+    }
+}
+
+/* Ajustes para móviles pequeños */
+@media (max-width: 576px) {
+
+    .logo-pnp,
+    .logo-dircri {
+        max-height: 45px;
+    }
+
+    .header-titulo-principal {
+        font-size: 1.2rem;
+    }
+
+    .header-subtitulo {
+        font-size: 0.9rem;
+    }
+}
+
+/*______________________________________________________________________________________*/
+
+/* Barra de navegación */
+.navbar-dircri {
+   background: linear-gradient(to right, rgba(21, 140, 97, 1) 0%, rgba(21, 140, 97, 0.95) 20%, rgba(21, 140, 97, 0.85) 30%, rgba(21, 140, 97, 0.75) 40%, rgba(21, 140, 97, 0.55) 50%, rgba(105, 143, 129, 0) 60%, rgba(21, 140, 97, 0) 90%, rgba(21, 140, 97, 0) 100%);
+font-family: Arial, sans-serif;
+}
+
+
+/* Enlaces del menú */
+.navbar-dircri .nav-link {
+    color: white !important;
+    font-size: 0.975rem !important;
+    /* 75% de 1.3rem */
+    font-weight: 500;
+    font-family: Arial, sans-serif;
+    padding: 1rem 1.5rem !important;
+    /* py-3 px-4 equivalent */
+
+}
+
+.navbar-dircri .nav-link:hover {
+    background-color: rgba(14, 75, 57, 0.7) !important;
+    color: white !important;
+}
+
+/* Dropdowns del menú */
+.navbar-dircri .dropdown-menu {
+    background-color: rgba(21, 140, 97, 0.95);
+    border: none;
+    border-radius: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin-top: 0;
+    font-family: Arial, sans-serif;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+/* Scroll personalizado para dropdown-menu */
+.navbar-dircri .dropdown-menu::-webkit-scrollbar {
+    width: 6px;
+    transform: scale(1.03) translateY(-5px);
+}
+
+.navbar-dircri .dropdown-menu::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+
+.navbar-dircri .dropdown-menu::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 3px;
+    transition: background 0.3s ease;
+}
+
+.navbar-dircri .dropdown-menu::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Para Firefox */
+.navbar-dircri .dropdown-menu {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.3) rgba(255, 255, 255, 0.1);
+}
+
+.navbar-dircri .dropdown-item {
+    color: white !important;
+    font-size: 0.825rem !important;
+    /* 75% de 1.1rem */
+    padding: 1rem !important;
+    /* p-3 equivalent */
+    transition: all 0.3s ease;
+}
+
+.navbar-dircri .dropdown-item:hover {
+    background-color: rgba(14, 75, 57, 0.7) !important;
+    color: white !important;
+    transform: scale(1.10) translateY(-5px);
+}
+
+/* Hover para mostrar dropdowns - Mejorado */
+.navbar-dircri .dropdown:hover .dropdown-menu {
+    display: block !important;
+    transform: scale(1.10) translateY(-5px);
+}
+
+.navbar-dircri .dropdown:hover .nav-link {
+    background-color: rgba(14, 75, 57, 0.7) !important;
+    transform: scale(1.03) translateY(-5px);
+}
+
+/* Mantener dropdown visible cuando se hace hover sobre el dropdown */
+.navbar-dircri .dropdown-menu:hover {
+    display: block !important;
+
+}
+
+/* estilo para menus Responsive usando clases Bootstrap */
+
+
+
+    @media (max-width: 992px) {
+  .navbar-dircri .nav-link {
+    font-size: 0.9rem !important;
+    padding: 0.75rem 1rem !important;
+  }
+
+  .navbar-dircri .dropdown-item {
+    font-size: 0.8rem !important;
+    padding: 0.5rem 1rem !important;
+  }
+
+  /* Desactivar transformaciones grandes en móviles */
+  .navbar-dircri .dropdown-item:hover,
+  .navbar-dircri .dropdown:hover .nav-link {
+    transform: none !important;
+  }
+}
+
+
+@media (max-width: 576px) {
+
+
+    .navbar-dircri .nav-link {
+        font-size: 0.75rem !important;
+        /* 75% de 1rem */
+        padding: 0.5rem 0.75rem !important;
+        /* py-1 px-2 equivalent */
+    }
+
+    .navbar-dircri .dropdown-item {
+        font-size: 0.675rem !important;
+        /* 75% de 0.9rem */
+        padding: 0.5rem !important;
+        /* py-1 px-1 equivalent */
+    }
+}
+
+/*--------------------------------------------------------------------------------------*/
+/* Estilos para el carrusel - Flechas ocultas por defecto */
+.carousel-control-hover {
+    opacity: 0 !important;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.carousel:hover .carousel-control-hover {
+    opacity: 1 !important;
+}
+
+
+/* Asegurar que las flechas sean visibles en dispositivos móviles al tocar */
+@media (max-width: 768px) {
+    .carousel-control-hover {
+        opacity: 0.7 !important;
+    }
+
+    .carousel:hover .carousel-control-hover {
+        opacity: 0.7 !important;
+    }
+}
+
+/*____FOOTER_______________________________________________________________________________________*/
+/* Estilos para las líneas de títulos del footer */
+
+/* Contenedor de divisiones del footer-ESCUDOOS */
+.footer-divisiones-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1rem 0;
+
+}
+
+
+/* Footer general */
+footer {
+    background-color: #126049 !important;
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* Títulos de secciones */
+footer h5 {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+/* Textos dentro de cada bloque */
+footer .text-justify {
+    text-align: justify;
+    font-size: 0.85rem;
+}
+
+/* Línea inferior de los títulos */
+.footer-title-line {
+    border-bottom: 2px solid white;
+}
+
+/* Ajustes para el copyright */
+.footer-bottom {
+    background-color: #0b3b2e;
+    font-size: 0.75rem;
+}
+
+/* Estilos responsive */
+@media (max-width: 991px) {
+
+    footer .col-lg-3,
+    footer .col-lg-4,
+    footer .col-lg-2 {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    footer .text-justify {
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    footer {
+        font-size: 0.8rem;
+    }
+
+    footer h5 {
+        font-size: 0.9rem;
+    }
+}
+
+_
+/*_______________________________________________________________________________*/
+
+
+/* Estilos para páginas con fondo verde */
+.page-background {
+    background-color: rgb(27, 95, 50) !important;
+}
+
+/* Margen superior para dejar espacio al header fijo */
+.main-content-margin {
+    margin-top: 180px;
+    /* Aumentado para cubrir header completo (escudos + navegación) */
+}
+
+/* Clase alternativa para contenido principal */
+.main-content {
+    margin-top: 180px;
+    /* Mismo margen que main-content-margin */
+}
+
+/* Estilos para tarjetas de contenido */
+.content-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para elementos de función */
+.funcion-item {
+    background-color: white;
+    padding: 1.5rem;
+    border-left: 5px solid #2a5d34;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.funcion-item:hover {
+    transform: translateX(5px);
+}
+
+.funcion-item h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+
+}
+
+
+
+/* Estilos para elementos de actividad */
+.actividad {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-left: 5px solid #1b5f32;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease;
+}
+
+.actividad:hover {
+    transform: translateX(10px);
+
+}
+
+.actividad h3 {
+    color: #1b5f32;
+    margin-bottom: 0.5rem;
+}
+
+.actividad small {
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+/* Estilos para contenedor de PDF */
+.pdf-container {
+    background-color: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.pdf-container iframe {
+    width: 100%;
+    height: 80vh;
+    border: none;
+
+
+}
+
+
+
+/* Puedes agregar aquí otros estilos globales o de tarjetas, etc. */
+
+/* Responsive para el margen superior */
+@media (max-width: 768px) {
+
+    .main-content-margin,
+    .main-content {
+        margin-top: 160px;
+        /* Menor margen en móviles */
+    }
+}
+
+@media (max-width: 576px) {
+
+    .main-content-margin,
+    .main-content {
+        margin-top: 140px;
+        /* Margen aún menor en pantallas pequeñas */
+    }
+}
+
+/* Clase para fondo con color personalizado */
+.content-background {
+    background-color: #82ad8f !important;
+    border-radius: 0.5rem;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(238, 236, 236, 0.1);
+
+
+
+    .content-background {
+        margin: 20px;
+        /* Aplica margen arriba, abajo, izquierda y derecha */
+    }
+}
+
+@media (max-width: 768px) {
+    .content-background {
+        margin: 10px;
+        /* margen más pequeño en tablets */
+    }
+}
+
+@media (max-width: 576px) {
+    .content-background {
+        margin: 5px;
+        /* margen mínimo en móviles */
+    }
+}
+
+
+
+
+
+/* Clase para texto sin fondo ni sombra */
+.content-background-transparent {
+    background-color: transparent !important;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+
+}
+
+
+/*-------------------------------------------------------------------------------------------------------
+PARA MINISION Y VISION*/
+.mision-contenido,
+.vision-contenido {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.mision-contenido:hover,
+.vision-contenido:hover,
+.content-background:hover.fondo-repetido {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/*efecto caida de agua en genral*/
+@keyframes caerDeCanto {
+    0% {
+        transform: rotateY(90deg);
+        opacity: 03;
+    }
+
+    100% {
+        transform: rotateY(0deg);
+        opacity: 1;
+    }
+}
+
+.mision-contenido,
+.vision-contenido,
+.content-background,
+.organigrama-imagen,
+.fondo-repetido {
+    animation: caerDeCanto 2s ease-out forwards;
+    transform-origin: left;
+    opacity: 0;
+}
+
+/* Al pasar el mouse, se inclina como si estuviera cayendo de canto */
+.mision-contenido:hover,
+.vision-contenido {
+    transform: rotateY(15deg);
+}
+
+/* FUNCIONES--------------------------------------------------------*/
+
+
+
+
+/*fclase fondo de color para las diviciones, mision y vision*/
+
+
+.escena .content-background {
+    background-color: #ffffff !important;
+    /* blanco */
+
+}
+
+.laboratorio .content-background {
+    background-color: #ffffff !important;
+    /* blanco */
+}
+
+.identificacion .content-background {
+    background-color: #ffffff !important;
+    /* blanco */
+}
+
+.mision .content-background {
+    background-color: #ffffff !important;
+    /* blanco */
+
+}
+
+.vision .content-background {
+    background-color: #ffffff !important;
+    /* blanco */
+}
+
+.bienvenida .content-background {
+    background-color: #ffffff !important;
+    /* blanco */
+
+
+}
+
+
+
+.sistema .content-background {
+    background-color: #ffffff !important;
+    /* blanco */
+}
+
+/* Clase para texto más grande */
+.text-large {
+    font-size: 1.25rem;
+    line-height: 1.6;
+
+}
+
+/* Clase para texto más pequeño */
+.text-medium {
+    font-size: 1rem;
+    line-height: 1.5;
+
+}
+
+.titulo-directorio {
+    color: #ffffff;
+    /* Azul, cámbialo por el color que desees */
+}
+
+
+/* Clase para color de texto verde oscuro */
+.text-green-dark {
+    color: #2a5d34 !important;
+}
+
+/* Clase para subrayado verde oscuro */
+.underline-green-dark {
+    border-bottom: 3px solid #2a5d34;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+/* Clase para subrayado de ancho completo */
+.underline-full-width {
+    border-bottom: 3px solid #2a5d34;
+    padding-bottom: 0.5rem;
+    display: block;
+    width: 100%;
+}
+
+/* Estilos para botones del directorio */
+.directorio-tab {
+    background-color: #2a5d34;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    margin-right: 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.directorio-tab:hover {
+    background-color: #1e4a2a;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.directorio-tab.active {
+    background-color: #1e4a2a;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para tabs de Bootstrap del directorio */
+#directorioTabs .nav-link {
+    background-color: #2a5d34;
+    color: white;
+    border: none;
+    margin-right: 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+#directorioTabs .nav-link:hover {
+    background-color: #1e4a2a;
+    color: white;
+    transform: translateY(-2px);
+}
+
+#directorioTabs .nav-link.active {
+    background-color: #1e4a2a;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para tarjetas de contacto */
+.contacto-card {
+    background-color: white;
+    padding: 1.5rem;
+    border-left: 5px solid #2a5d34;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.contacto-card:hover {
+    transform: translateX(5px);
+}
+
+.contacto-card h3 {
+    color: #2a5d34;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+/* Clase para fondo con color verde claro */
+.content-background-light {
+    background-color: #ccee0c !important;
+    border-radius: 0.5rem;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Clase para texto con color verde claro */
+.text-green-light {
+    color: #ccee0c !important;
+}
+
+
+
+/* Imagen del jefe - ajustes generales */
+.jefe-imagen {
+    max-width: 450px;
+    /* límite en pantallas grandes */
+    height: auto;
+}
+
+/* En pantallas medianas y pequeñas */
+@media (max-width: 768px) {
+    .jefe-imagen {
+        max-width: 200px;
+    }
+}
+
+/* En pantallas muy pequeñas (celulares chicos) */
+@media (max-width: 576px) {
+    .jefe-imagen {
+        max-width: 150px;
+    }
+}
+
+
+
+
+/*-__________________________________________________-
+
+/* Estilos para botones flotantes de redes sociales */
+.botones-flotantes-container {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.botones-flotantes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.boton-flotante {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.boton-flotante:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    color: white;
+    text-decoration: none;
+}
+
+.boton-flotante::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.boton-flotante:hover::before {
+    left: 100%;
+}
+
+/* Responsive para botones flotantes */
+@media (max-width: 768px) {
+    .botones-flotantes-container {
+        right: 10px;
+    }
+
+    .boton-flotante {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .botones-flotantes-container {
+        right: 5px;
+
+    }
+
+    .boton-flotante {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}
+
+/* Forzar color de hover de submenús igual al principal */
+.navbar-dircri .dropdown-item:hover {
+    background-color: rgba(14, 75, 57, 0.7) !important;
+    color: white !important;
+}
+
+/* Cuando el dropdown está abierto, lo hacemos estático para permitir scroll */
+.navbar-dircri .dropdown.dropdown-open .dropdown-menu {
+    position: static !important;
+    display: block !important;
+    width: 100%;
+    box-shadow: none;
+    margin-top: 0;
+}
+
+/* Contenedor de documento */
+.documento-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+    border: 1px solid #dee2e6;
+    margin-bottom: 0.5rem;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #fff;
+    flex-wrap: wrap;
+    /* Para que los elementos internos se ajusten en móviles */
+}
+
+/* Hover */
+.documento-item:hover {
+    background-color: #f8f9fa;
+    border-color: #2a5d34;
+    transform: translateX(3px);
+    box-shadow: 0 2px 8px rgba(42, 93, 52, 0.15);
+}
+
+/* Enlaces */
+.documento-item a {
+    flex: 1;
+    padding: 0.5rem 0;
+    color: #000;
+    text-decoration: none;
+}
+
+.documento-item a:hover {
+    color: #2a5d34 !important;
+    text-decoration: underline !important;
+}
+
+/* Íconos dentro del documento */
+.documento-item i {
+    font-size: 1.2rem;
+    margin-left: 1rem;
+}
+
+/* Imagen de documento o tarjeta */
+.documento-item img {
+    max-width: 100px;
+    height: auto;
+    border-radius: 0.5rem;
+    margin-right: 1rem;
+}
+
+/* Responsive para tablets */
+@media (max-width: 768px) {
+    .documento-item {
+        flex-direction: column;
+        /* apila elementos verticalmente */
+        align-items: flex-start;
+        padding: 0.5rem;
+    }
+
+    .documento-item img {
+        max-width: 80px;
+        margin: 0 0 0.5rem 0;
+    }
+
+    .documento-item a {
+        font-size: 0.95rem;
+    }
+
+    .documento-item i {
+        font-size: 1rem;
+        margin-left: 0.5rem;
+    }
+}
+
+/* Responsive para móviles */
+@media (max-width: 576px) {
+    .documento-item img {
+        max-width: 70px;
+    }
+
+    .documento-item a {
+        font-size: 0.9rem;
+    }
+
+    .documento-item i {
+        font-size: 0.9rem;
+        margin-left: 0.25rem;
+    }
+}
+
+/* Tarjetas con imagen superior */
+.card-img-top {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+
+/* fondo proncipal del body
+________________________________________________________________________________________ --------- */
+
+
+body {
+    margin: 0;
+    background: #15673f;
+
+    font-family: Arial, sans-serif;
+}
+
+/* GALERIA DIRCRI
+________________________________________________________________________________________ --------- */
+.container {
+    padding: 40px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.division {
+    margin-bottom: 3rem;
+}
+
+.division h4 {
+    color: #0f0f0e;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.departamento {
+    margin-bottom: 2rem;
+}
+
+.departamento h5 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #FFFFFF;
+}
+
+.carrusel-container {
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.5s ease;
+}
+
+.galeria-carrusel {
+    display: flex;
+    width: fit-content;
+    animation: none;
+    transition: transform 0.3s ease;
+}
+
+.galeria-img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    margin-right: 8px;
+    border-radius: 10px;
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+}
+
+
+
+/* Al pasar el cursor por encima, el carrusel se eleva y se agranda ligeramente */
+.carrusel-container:hover {
+    transform: scale(1.03) translateY(-5px);
+}
+
+/* Fila de imágenes del carrusel */
+.galeria-carrusel,
+capacitacion-carrusel {
+    display: flex;
+    width: fit-content;
+    animation: none;
+    transition: transform 0.3s ease;
+}
+
+/* Animación activada al hover */
+.carrusel-container:hover .galeria-carrusel {
+    animation: scroll-left 20s linear infinite;
+}
+
+/* Animación carrusel infinito */
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Ajuste de imágenes del carrusel */
+.carousel-img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* En pantallas pequeñas, reducir altura */
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 50vh;
+    }
+}
+
+/*DIV. PANTALLA INFERIOR DE INICIO-------------------------------------------------------------*/
+
+.fondo-repetido {
+    background-image: url('assets/img/escudo_pnp.jpg');
+    background-repeat: repeat;
+    background-size: 60px;
+    /* Tamaño de cada repetición */
+    background-color: #067c45;
+    /* color de fondo base, opcional */
+    margin: 10px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+
+    color: black;
+    /* asegúrate de que el texto sea legible */
+
+    border-radius: 10px;
+
+}
+
+
+
+.titulo {
+    color: #126049;
+    font-weight: bold;
+
+}
+
+.icono {
+    font-size: 1.2rem;
+    color: #126049;
+}
+
+.list-group-item {
+    font-size: 1.05rem;
+}
+
+
+
+/* REVISTA DIRCRI */
+.main-content revista {
+    padding: 20px;
+}
+
+.revista-titulo-principal {
+    text-align: center;
+    font-size: 2rem;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+}
+
+.revista-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.revista-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 310px;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.revista-card:hover {
+    transform: scale(1.03);
+}
+
+.revista-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.revista-card-body {
+    padding: 15px;
+}
+
+.revista-titulo {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 8px;
+    text-align: center
+}
+
+.revista-descripcion {
+    font-size: 0.95rem;
+    color: #555;
+    text-align: justify;
+    /* 👈 Esta línea justifica el texto */
+}
+
+/*boton ver galeria--------------------------------------------------------------------------*/
+
+.btn-hover-move {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-hover-move:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/*BIENVENIDAD-------------------------------------------------------------------------------*/
+
+.titulo-principal {
+    text-align: center;
+    color: #b5cf1e;
+    font-weight: bold;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+
+
+.saludo {
+    animation: slideInLeft 1s ease-out;
+}
+
+.foto {
+    animation: slideInRight 1s ease-out;
+}
+
+.director-img {
+    max-width: 85%;
+    border: 4px solid #0e0f0f;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.img-tecnologia {
+    width: 50%;
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 6px;
+}
+
+/* galeria de directore */
+
+.slider-galeria {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+    white-space: nowrap;
+}
+
+.slider-item {
+    flex: 0 0 auto;
+    width: 220px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    position: relative;
+}
+
+.slider-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px 10px 0 0;
+}
+
+.slider-item .info {
+    padding: 10px;
+    font-size: 0.9rem;
+    display: none;
+}
+
+.slider-item:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.slider-item:hover .info {
+    display: block;
+}
+
+.slider-galeria::-webkit-scrollbar {
+    height: 8px;
+}
+
+.slider-galeria::-webkit-scrollbar-thumb {
+    background-color: #126049;
+    border-radius: 10px;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Identificación - Dirección de Criminalística PNP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="styes.css" rel="stylesheet">
+</head>
+
+<body class="page-background identificacion">
+  <!-- Contenedor para el header -->
+  <div id="header-container"></div>
+
+  <!-- Contenido principal de la página -->
+  <main class="main-content">
+    <div class="container-lg py-5">
+      <div class="row">
+        <div class="col-12">
+          <h2 class="text-center mb-4" style="color: #ccee0c;">DIVISIÓN DE IDENTIFICACIÓN CRIMINALÍSTICA</h2>
+          
+          <!-- Primer div con fondo verde -->
+          <div class="content-background mb-4; container-fluid fondo-repetido">
+            <h2 class="text-dark mb-4 text-center identificacion-saludo-titulo">Saludo del Jefe de División de Identificación</h2>
+            <div class="text-center mb-4;">
+              <img src="assets/img/jefe_identificacion.jpg" alt="Jefe de División de Identificación" class="img-fluid rounded jefe-imagen">
+            </div>
+            <div class="identificacion-saludo-contenido">
+              <!-- Contenido se cargará dinámicamente -->
+            </div>
+          </div>
+          
+          <!-- Segundo div con fondo verde claro -->
+           <br>
+          <h2 class="text-center mb-4"style="color: #ccee0c;">DEPARTAMENTOS DE LA DIVISIÓN DE IDENTIFICACIÓN CRIMINALÍSTICA</h2>
+          
+          <!-- Tercer div con fondo verde -->
+          <div class="content-background mb-4; fondo-repetido">
+            <div class="identificacion-departamentos-contenido">
+              <!-- Contenido se cargará dinámicamente -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Contenedor para el footer -->
+  <div id="footer-container"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/menu.js"></script>
+  <script src="assets/js/identificacion.js"></script>
+  <script src="assets/js/botones-flotantes.js"></script>
+  <script>
+    // Cargar contenido de identificación cuando el DOM esté listo
+    document.addEventListener('DOMContentLoaded', function() {
+      cargarContenidoIdentificacion();
+    });
+  </script>
+</body>
+
+</html>

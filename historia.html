@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Línea de Tiempo - Dirección de Criminalística PNP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="styes.css" rel="stylesheet">
+</head>
+
+<body class="page-background">
+
+  <!-- Contenedor del encabezado (puedes cargarlo dinámicamente si deseas) -->
+  <div id="header-container"></div>
+
+  <!-- Contenido principal -->
+<main class="main-content">
+  <div style="display: flex; max-width: 2100px; margin: 10px auto; padding: 50px; gap: 50px;">
+  
+
+    <!-- Menú lateral con fondo verde más ancho -->
+    <div style="width: 360px; background-color: #126049; border-radius: 10px; padding: 20px; color: white;">
+
+      <h3 style="text-align: center; margin-bottom: 20px;">DIRCRI PNP</h3>
+      
+
+      <button onclick="mostrarLineaTiempo()"
+        style="display: flex; align-items: center; justify-content: flex-start; gap: 10px; background-color: white; color: #126049; border: none; padding: 12px 15px; margin-bottom: 10px; width: 100%; border-radius: 8px; font-weight: bold; cursor: pointer; white-space: nowrap; text-align: left;">
+        📜 Línea de Tiempo
+      </button>
+
+      <button onclick="mostrarResolucion()"
+        style="display: flex; align-items: center; justify-content: flex-start; gap: 10px; background-color: white; color: #126049; border: none; padding: 12px 15px; margin-bottom: 10px; width: 100%; border-radius: 8px; font-weight: bold; cursor: pointer; white-space: nowrap; text-align: left;">
+        📝 Resolución de Creación
+      </button>
+
+      <button onclick="mostrarGaleriaDirectores()"
+        style="display: flex; align-items: center; justify-content: flex-start; gap: 10px; background-color: white; color: #126049; border: none; padding: 12px 15px; width: 100%; border-radius: 8px; font-weight: bold; cursor: pointer; white-space: nowrap; text-align: left;">
+        👮‍♂️ Galería de Directores
+      </button>
+    </div>
+
+    <!-- Contenedor dinámico -->
+    <div id="contenido"
+        <div class="container-fluid fondo-repetido">
+    <div class="bg-light text-center p-3 border rounded mb-4">
+  <h5 class="text-success fw-bold mb-1">Dirección de Criminalística a través de la historia</h5>
+  <p class="mb-0">Al servicio de la sociedad peruana, fortaleciendo la justicia con ciencia.</p>
+   <p class="text-center">Seleccione una opción del menú para ver el contenido.</p>
+</div>
+    </div>
+    </div>
+
+    </div>
+  </main>
+
+  <!-- Contenedor del pie de página -->
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/historia.js"></script>
+  <script src="assets/js/menu.js"></script>
+  <script src="assets/js/botones-flotantes.js"></script>
+</body>
+
+
+<!-- Contenedor para el footer -->
+<div id="footer-container"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="assets/js/menu.js"></script>
+<script src="assets/js/botones-flotantes.js"></script>
+</body>
+
+</html>
